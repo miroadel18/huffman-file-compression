@@ -1,0 +1,15 @@
+# Visual Studio build output
+x64/
+Debug/
+Release/
+.vs/
+*.vcxproj.user
+
+# compiled program and test output
+huffman
+huffman.exe
+*.ece2103
+*.bmp
+
+# macOS
+.DS_Store
